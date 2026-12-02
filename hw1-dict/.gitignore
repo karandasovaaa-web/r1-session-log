@@ -1,0 +1,6 @@
+*.txt
+*.exe
+collisions.txt
+attack_input.txt
+attack_input_bytes.txt
+attack_output.txt
