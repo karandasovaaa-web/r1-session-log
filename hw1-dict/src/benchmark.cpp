@@ -18,11 +18,16 @@ string random_string(int len, mt19937& gen) {
 }
 
 long long measure_hash(const vector<string>& keys) {
-    { HashTable<FixedPolynomialHash> dict(FixedPolynomialHash{}); for (const auto& k : keys) dict.insert(k, 1); for (const auto& k : keys) { long long v; dict.find(k, v); } }
+    // Прогрев
+    {
+        HashTable dict(FixedPolynomialHash{});
+        for (const auto& k : keys) dict.insert(k, 1);
+        for (const auto& k : keys) { long long v; dict.find(k, v); }
+    }
     vector<long long> times;
     for (int rep = 0; rep < 7; ++rep) {
         auto start = high_resolution_clock::now();
-        HashTable<FixedPolynomialHash> dict(FixedPolynomialHash{});
+        HashTable dict(FixedPolynomialHash{});
         for (const auto& k : keys) dict.insert(k, 1);
         for (const auto& k : keys) { long long v; dict.find(k, v); }
         times.push_back(duration_cast<microseconds>(high_resolution_clock::now() - start).count());
@@ -32,7 +37,12 @@ long long measure_hash(const vector<string>& keys) {
 }
 
 long long measure_bst(const vector<string>& keys) {
-    { BinarySearchTree dict; for (const auto& k : keys) dict.insert(k, 1); for (const auto& k : keys) { long long v; dict.find(k, v); } }
+    // Прогрев
+    {
+        BinarySearchTree dict;
+        for (const auto& k : keys) dict.insert(k, 1);
+        for (const auto& k : keys) { long long v; dict.find(k, v); }
+    }
     vector<long long> times;
     for (int rep = 0; rep < 7; ++rep) {
         auto start = high_resolution_clock::now();
@@ -46,7 +56,12 @@ long long measure_bst(const vector<string>& keys) {
 }
 
 long long measure_tree(const vector<string>& keys) {
-    { RedBlackTree dict; for (const auto& k : keys) dict.insert(k, 1); for (const auto& k : keys) { long long v; dict.find(k, v); } }
+    // Прогрев
+    {
+        RedBlackTree dict;
+        for (const auto& k : keys) dict.insert(k, 1);
+        for (const auto& k : keys) { long long v; dict.find(k, v); }
+    }
     vector<long long> times;
     for (int rep = 0; rep < 7; ++rep) {
         auto start = high_resolution_clock::now();
@@ -67,10 +82,22 @@ int main(int argc, char* argv[]) {
     vector<string> keys;
     mt19937 gen(42);
 
-    if (load_type == "random") for (int i = 0; i < N; ++i) keys.push_back(random_string(10, gen));
-    else if (load_type == "sorted") for (int i = 0; i < N; ++i) { string s = to_string(i); while (s.length() < 10) s = "0" + s; keys.push_back(s); }
-    else if (load_type == "collisions") { ifstream in("collisions.txt"); string k; while (in >> k && keys.size() < N) keys.push_back(k); while (keys.size() < N) keys.push_back("0"); }
-    else return 1;
+    if (load_type == "random") {
+        for (int i = 0; i < N; ++i) keys.push_back(random_string(10, gen));
+    } else if (load_type == "sorted") {
+        for (int i = 0; i < N; ++i) {
+            string s = to_string(i);
+            while (s.length() < 10) s = "0" + s;
+            keys.push_back(s);
+        }
+    } else if (load_type == "collisions") {
+        ifstream in("collisions.txt");
+        string k;
+        while (in >> k && keys.size() < N) keys.push_back(k);
+        while (keys.size() < N) keys.push_back("0");
+    } else {
+        return 1;
+    }
 
     long long t_hash = measure_hash(keys);
     long long t_bst = measure_bst(keys);
