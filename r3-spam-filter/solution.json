@@ -1,0 +1,6 @@
+{
+  "author": "Каранадасов",
+  "language": "C++17",
+  "build": "g++ -O2 -std=c++17 -o solution src/main.cpp",
+  "run": "./solution"
+}
