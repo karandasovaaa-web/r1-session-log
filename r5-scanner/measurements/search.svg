@@ -1,0 +1,104 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="350" viewBox="0 0 1100 350" font-family="Arial" font-size="17" fill="#18334b"><rect width="100%" height="100%" fill="#fff"/>
+<text x="14" y="26" text-anchor="start" font-size="20" font-weight="bold">Основная серия</text>
+<text x="56" y="44" text-anchor="end" font-size="15">мс</text>
+<path d="M69.0 62 V286" stroke="#e7edf2"/>
+<text x="69.0" y="310" text-anchor="middle" >0</text>
+<path d="M180.0 62 V286" stroke="#e7edf2"/>
+<text x="180.0" y="310" text-anchor="middle" >400</text>
+<path d="M291.0 62 V286" stroke="#e7edf2"/>
+<text x="291.0" y="310" text-anchor="middle" >800</text>
+<path d="M402.0 62 V286" stroke="#e7edf2"/>
+<text x="402.0" y="310" text-anchor="middle" >1200</text>
+<path d="M513.0 62 V286" stroke="#e7edf2"/>
+<text x="513.0" y="310" text-anchor="middle" >1600</text>
+<text x="291.0" y="341" text-anchor="middle" >Число сигнатур K</text>
+<path d="M69 286.0 H513" stroke="#d5dfe8"/>
+<text x="56" y="292.0" text-anchor="end" >0</text>
+<path d="M69 230.0 H513" stroke="#d5dfe8"/>
+<text x="56" y="236.0" text-anchor="end" >90</text>
+<path d="M69 174.0 H513" stroke="#d5dfe8"/>
+<text x="56" y="180.0" text-anchor="end" >180</text>
+<path d="M69 118.0 H513" stroke="#d5dfe8"/>
+<text x="56" y="124.0" text-anchor="end" >270</text>
+<path d="M69 62.0 H513" stroke="#d5dfe8"/>
+<text x="56" y="68.0" text-anchor="end" >360</text>
+<path stroke="#b44612" stroke-width="3" d="M295 20h22"/>
+<text x="324" y="26" text-anchor="start" fill="#b44612" font-weight="bold">Наивный</text>
+<polyline fill="none" stroke="#b44612" stroke-width="3.5" points="82.88,279.33 96.75,272.78 124.50,259.81 180.00,233.38 291.00,181.60 513.00,78.29"/>
+<circle fill="#b44612" cx="82.88" cy="279.33" r="4.5"><title>Наивный, 50 — 10,7204 мс</title></circle>
+<circle fill="#b44612" cx="96.75" cy="272.78" r="4.5"><title>Наивный, 100 — 21,2491 мс</title></circle>
+<circle fill="#b44612" cx="124.50" cy="259.81" r="4.5"><title>Наивный, 200 — 42,0865 мс</title></circle>
+<circle fill="#b44612" cx="180.00" cy="233.38" r="4.5"><title>Наивный, 400 — 84,5706 мс</title></circle>
+<circle fill="#b44612" cx="291.00" cy="181.60" r="4.5"><title>Наивный, 800 — 167,785 мс</title></circle>
+<circle fill="#b44612" cx="513.00" cy="78.29" r="4.5"><title>Наивный, 1600 — 333,827 мс</title></circle>
+<path stroke="#0067b1" stroke-width="3" d="M420 20h22"/>
+<text x="449" y="26" text-anchor="start" fill="#0067b1" font-weight="bold">АК</text>
+<polyline fill="none" stroke="#0067b1" stroke-width="3.5" points="82.88,284.64 96.75,284.48 124.50,284.48 180.00,284.21 291.00,283.70 513.00,283.10"/>
+<circle fill="#0067b1" cx="82.88" cy="284.64" r="4.5"><title>АК, 50 — 2,1827 мс</title></circle>
+<circle fill="#0067b1" cx="96.75" cy="284.48" r="4.5"><title>АК, 100 — 2,44247 мс</title></circle>
+<circle fill="#0067b1" cx="124.50" cy="284.48" r="4.5"><title>АК, 200 — 2,44126 мс</title></circle>
+<circle fill="#0067b1" cx="180.00" cy="284.21" r="4.5"><title>АК, 400 — 2,87888 мс</title></circle>
+<circle fill="#0067b1" cx="291.00" cy="283.70" r="4.5"><title>АК, 800 — 3,69376 мс</title></circle>
+<circle fill="#0067b1" cx="513.00" cy="283.10" r="4.5"><title>АК, 1600 — 4,66305 мс</title></circle>
+<text x="564" y="26" text-anchor="start" font-size="20" font-weight="bold">Малые K</text>
+<text x="606" y="44" text-anchor="end" font-size="15">мс</text>
+<path d="M619.0 62 V286" stroke="#e7edf2"/>
+<text x="619.0" y="310" text-anchor="middle" >1</text>
+<path d="M707.8 62 V286" stroke="#e7edf2"/>
+<text x="707.8" y="310" text-anchor="middle" >4</text>
+<path d="M826.2 62 V286" stroke="#e7edf2"/>
+<text x="826.2" y="310" text-anchor="middle" >8</text>
+<path d="M944.6 62 V286" stroke="#e7edf2"/>
+<text x="944.6" y="310" text-anchor="middle" >12</text>
+<path d="M1063.0 62 V286" stroke="#e7edf2"/>
+<text x="1063.0" y="310" text-anchor="middle" >16</text>
+<text x="841.0" y="341" text-anchor="middle" >Число сигнатур K</text>
+<path d="M619 286.0 H1063" stroke="#d5dfe8"/>
+<text x="606" y="292.0" text-anchor="end" >0</text>
+<path d="M619 230.0 H1063" stroke="#d5dfe8"/>
+<text x="606" y="236.0" text-anchor="end" >1</text>
+<path d="M619 174.0 H1063" stroke="#d5dfe8"/>
+<text x="606" y="180.0" text-anchor="end" >2</text>
+<path d="M619 118.0 H1063" stroke="#d5dfe8"/>
+<text x="606" y="124.0" text-anchor="end" >3</text>
+<path d="M619 62.0 H1063" stroke="#d5dfe8"/>
+<text x="606" y="68.0" text-anchor="end" >4</text>
+<path stroke="#b44612" stroke-width="3" d="M845 20h22"/>
+<text x="874" y="26" text-anchor="start" fill="#b44612" font-weight="bold">Наивный</text>
+<polyline fill="none" stroke="#b44612" stroke-width="3.5" points="619.00,273.21 648.60,260.11 678.20,246.63 707.80,234.80 737.40,222.19 767.00,208.61 796.60,200.33 826.20,188.46 855.80,172.85 885.40,165.51 915.00,152.97 944.60,138.43 974.20,126.86 1003.80,116.18 1033.40,101.69 1063.00,81.20"/>
+<circle fill="#b44612" cx="619.00" cy="273.21" r="4.5"><title>Наивный, 1 — 0,228367 мс</title></circle>
+<circle fill="#b44612" cx="648.60" cy="260.11" r="4.5"><title>Наивный, 2 — 0,462397 мс</title></circle>
+<circle fill="#b44612" cx="678.20" cy="246.63" r="4.5"><title>Наивный, 3 — 0,703045 мс</title></circle>
+<circle fill="#b44612" cx="707.80" cy="234.80" r="4.5"><title>Наивный, 4 — 0,914259 мс</title></circle>
+<circle fill="#b44612" cx="737.40" cy="222.19" r="4.5"><title>Наивный, 5 — 1,13947 мс</title></circle>
+<circle fill="#b44612" cx="767.00" cy="208.61" r="4.5"><title>Наивный, 6 — 1,38194 мс</title></circle>
+<circle fill="#b44612" cx="796.60" cy="200.33" r="4.5"><title>Наивный, 7 — 1,52991 мс</title></circle>
+<circle fill="#b44612" cx="826.20" cy="188.46" r="4.5"><title>Наивный, 8 — 1,74186 мс</title></circle>
+<circle fill="#b44612" cx="855.80" cy="172.85" r="4.5"><title>Наивный, 9 — 2,02045 мс</title></circle>
+<circle fill="#b44612" cx="885.40" cy="165.51" r="4.5"><title>Наивный, 10 — 2,15161 мс</title></circle>
+<circle fill="#b44612" cx="915.00" cy="152.97" r="4.5"><title>Наивный, 11 — 2,37551 мс</title></circle>
+<circle fill="#b44612" cx="944.60" cy="138.43" r="4.5"><title>Наивный, 12 — 2,63523 мс</title></circle>
+<circle fill="#b44612" cx="974.20" cy="126.86" r="4.5"><title>Наивный, 13 — 2,84177 мс</title></circle>
+<circle fill="#b44612" cx="1003.80" cy="116.18" r="4.5"><title>Наивный, 14 — 3,03242 мс</title></circle>
+<circle fill="#b44612" cx="1033.40" cy="101.69" r="4.5"><title>Наивный, 15 — 3,29126 мс</title></circle>
+<circle fill="#b44612" cx="1063.00" cy="81.20" r="4.5"><title>Наивный, 16 — 3,6572 мс</title></circle>
+<path stroke="#0067b1" stroke-width="3" d="M970 20h22"/>
+<text x="999" y="26" text-anchor="start" fill="#0067b1" font-weight="bold">АК</text>
+<polyline fill="none" stroke="#0067b1" stroke-width="3.5" points="619.00,243.76 648.60,225.41 678.20,225.40 707.80,207.79 737.40,188.07 767.00,189.47 796.60,180.52 826.20,179.31 855.80,178.39 885.40,178.64 915.00,178.82 944.60,179.12 974.20,180.93 1003.80,180.06 1033.40,179.13 1063.00,177.74"/>
+<circle fill="#0067b1" cx="619.00" cy="243.76" r="4.5"><title>АК, 1 — 0,754345 мс</title></circle>
+<circle fill="#0067b1" cx="648.60" cy="225.41" r="4.5"><title>АК, 2 — 1,08191 мс</title></circle>
+<circle fill="#0067b1" cx="678.20" cy="225.40" r="4.5"><title>АК, 3 — 1,08216 мс</title></circle>
+<circle fill="#0067b1" cx="707.80" cy="207.79" r="4.5"><title>АК, 4 — 1,39663 мс</title></circle>
+<circle fill="#0067b1" cx="737.40" cy="188.07" r="4.5"><title>АК, 5 — 1,74883 мс</title></circle>
+<circle fill="#0067b1" cx="767.00" cy="189.47" r="4.5"><title>АК, 6 — 1,72379 мс</title></circle>
+<circle fill="#0067b1" cx="796.60" cy="180.52" r="4.5"><title>АК, 7 — 1,88351 мс</title></circle>
+<circle fill="#0067b1" cx="826.20" cy="179.31" r="4.5"><title>АК, 8 — 1,9052 мс</title></circle>
+<circle fill="#0067b1" cx="855.80" cy="178.39" r="4.5"><title>АК, 9 — 1,92159 мс</title></circle>
+<circle fill="#0067b1" cx="885.40" cy="178.64" r="4.5"><title>АК, 10 — 1,91709 мс</title></circle>
+<circle fill="#0067b1" cx="915.00" cy="178.82" r="4.5"><title>АК, 11 — 1,91387 мс</title></circle>
+<circle fill="#0067b1" cx="944.60" cy="179.12" r="4.5"><title>АК, 12 — 1,90849 мс</title></circle>
+<circle fill="#0067b1" cx="974.20" cy="180.93" r="4.5"><title>АК, 13 — 1,87621 мс</title></circle>
+<circle fill="#0067b1" cx="1003.80" cy="180.06" r="4.5"><title>АК, 14 — 1,89184 мс</title></circle>
+<circle fill="#0067b1" cx="1033.40" cy="179.13" r="4.5"><title>АК, 15 — 1,90844 мс</title></circle>
+<circle fill="#0067b1" cx="1063.00" cy="177.74" r="4.5"><title>АК, 16 — 1,93329 мс</title></circle>
+</svg>

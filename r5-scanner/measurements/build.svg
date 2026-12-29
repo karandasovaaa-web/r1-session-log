@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="990" height="308" viewBox="0 0 990 308" font-family="Arial" font-size="17" fill="#18334b"><rect width="100%" height="100%" fill="#fff"/>
+<text x="14" y="26" text-anchor="start" font-size="20" font-weight="bold">Время построения автомата Ахо-Корасика</text>
+<text x="56" y="44" text-anchor="end" font-size="15">мс</text>
+<path d="M69.0 62 V244" stroke="#e7edf2"/>
+<text x="69.0" y="268" text-anchor="middle" >0</text>
+<path d="M245.8 62 V244" stroke="#e7edf2"/>
+<text x="245.8" y="268" text-anchor="middle" >2500</text>
+<path d="M422.6 62 V244" stroke="#e7edf2"/>
+<text x="422.6" y="268" text-anchor="middle" >5000</text>
+<path d="M599.4 62 V244" stroke="#e7edf2"/>
+<text x="599.4" y="268" text-anchor="middle" >7500</text>
+<path d="M776.2 62 V244" stroke="#e7edf2"/>
+<text x="776.2" y="268" text-anchor="middle" >10000</text>
+<path d="M953.0 62 V244" stroke="#e7edf2"/>
+<text x="953.0" y="268" text-anchor="middle" >12500</text>
+<text x="511.0" y="299" text-anchor="middle" >Суммарная длина сигнатур S, байт</text>
+<path d="M69 244.0 H953" stroke="#d5dfe8"/>
+<text x="56" y="250.0" text-anchor="end" >0</text>
+<path d="M69 198.5 H953" stroke="#d5dfe8"/>
+<text x="56" y="204.5" text-anchor="end" >0,2</text>
+<path d="M69 153.0 H953" stroke="#d5dfe8"/>
+<text x="56" y="159.0" text-anchor="end" >0,4</text>
+<path d="M69 107.5 H953" stroke="#d5dfe8"/>
+<text x="56" y="113.5" text-anchor="end" >0,6</text>
+<path d="M69 62.00000000000003 H953" stroke="#d5dfe8"/>
+<text x="56" y="68.00000000000003" text-anchor="end" >0,8</text>
+<path stroke="#0067b1" stroke-width="3" d="M860 20h22"/>
+<text x="889" y="26" text-anchor="start" fill="#0067b1" font-weight="bold">АК</text>
+<polyline fill="none" stroke="#0067b1" stroke-width="3.5" points="69.71,243.86 70.27,243.74 70.63,243.73 71.40,243.56 71.97,243.50 72.47,243.49 72.82,243.44 73.67,243.32 74.45,243.04 75.51,243.07 76.07,243.09 76.35,243.07 76.99,242.95 77.42,242.84 78.19,242.77 78.90,242.63 88.66,241.50 99.62,240.26 107.97,239.32 127.91,237.59 145.24,235.30 182.58,230.63 198.91,227.47 212.07,221.63 290.78,209.38 347.00,176.71 505.13,168.59 622.24,144.87 935.53,79.72"/>
+<circle fill="#0067b1" cx="69.71" cy="243.86" r="4.5"><title>АК, 10 — 0,0006243 мс</title></circle>
+<circle fill="#0067b1" cx="70.27" cy="243.74" r="4.5"><title>АК, 18 — 0,0011642 мс</title></circle>
+<circle fill="#0067b1" cx="70.63" cy="243.73" r="4.5"><title>АК, 23 — 0,0011877 мс</title></circle>
+<circle fill="#0067b1" cx="71.40" cy="243.56" r="4.5"><title>АК, 34 — 0,0019172 мс</title></circle>
+<circle fill="#0067b1" cx="71.97" cy="243.50" r="4.5"><title>АК, 42 — 0,002195 мс</title></circle>
+<circle fill="#0067b1" cx="72.47" cy="243.49" r="4.5"><title>АК, 49 — 0,0022305 мс</title></circle>
+<circle fill="#0067b1" cx="72.82" cy="243.44" r="4.5"><title>АК, 54 — 0,0024607 мс</title></circle>
+<circle fill="#0067b1" cx="73.67" cy="243.32" r="4.5"><title>АК, 66 — 0,0029806 мс</title></circle>
+<circle fill="#0067b1" cx="74.45" cy="243.04" r="4.5"><title>АК, 77 — 0,0042224 мс</title></circle>
+<circle fill="#0067b1" cx="75.51" cy="243.07" r="4.5"><title>АК, 92 — 0,0040911 мс</title></circle>
+<circle fill="#0067b1" cx="76.07" cy="243.09" r="4.5"><title>АК, 100 — 0,0040135 мс</title></circle>
+<circle fill="#0067b1" cx="76.35" cy="243.07" r="4.5"><title>АК, 104 — 0,0041013 мс</title></circle>
+<circle fill="#0067b1" cx="76.99" cy="242.95" r="4.5"><title>АК, 113 — 0,0046175 мс</title></circle>
+<circle fill="#0067b1" cx="77.42" cy="242.84" r="4.5"><title>АК, 119 — 0,0050833 мс</title></circle>
+<circle fill="#0067b1" cx="78.19" cy="242.77" r="4.5"><title>АК, 130 — 0,0054157 мс</title></circle>
+<circle fill="#0067b1" cx="78.90" cy="242.63" r="4.5"><title>АК, 140 — 0,0060157 мс</title></circle>
+<circle fill="#0067b1" cx="88.66" cy="241.50" r="4.5"><title>АК, 278 — 0,0110037 мс</title></circle>
+<circle fill="#0067b1" cx="99.62" cy="240.26" r="4.5"><title>АК, 433 — 0,0164303 мс</title></circle>
+<circle fill="#0067b1" cx="107.97" cy="239.32" r="4.5"><title>АК, 551 — 0,0205892 мс</title></circle>
+<circle fill="#0067b1" cx="127.91" cy="237.59" r="4.5"><title>АК, 833 — 0,0281704 мс</title></circle>
+<circle fill="#0067b1" cx="145.24" cy="235.30" r="4.5"><title>АК, 1078 — 0,0382509 мс</title></circle>
+<circle fill="#0067b1" cx="182.58" cy="230.63" r="4.5"><title>АК, 1606 — 0,0587574 мс</title></circle>
+<circle fill="#0067b1" cx="198.91" cy="227.47" r="4.5"><title>АК, 1837 — 0,0726671 мс</title></circle>
+<circle fill="#0067b1" cx="212.07" cy="221.63" r="4.5"><title>АК, 2023 — 0,0983196 мс</title></circle>
+<circle fill="#0067b1" cx="290.78" cy="209.38" r="4.5"><title>АК, 3136 — 0,152163 мс</title></circle>
+<circle fill="#0067b1" cx="347.00" cy="176.71" r="4.5"><title>АК, 3931 — 0,295767 мс</title></circle>
+<circle fill="#0067b1" cx="505.13" cy="168.59" r="4.5"><title>АК, 6167 — 0,33148 мс</title></circle>
+<circle fill="#0067b1" cx="622.24" cy="144.87" r="4.5"><title>АК, 7823 — 0,43574 мс</title></circle>
+<circle fill="#0067b1" cx="935.53" cy="79.72" r="4.5"><title>АК, 12253 — 0,72209 мс</title></circle>
+</svg>
